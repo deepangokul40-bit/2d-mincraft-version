@@ -1,0 +1,69 @@
+:root{
+  --bg: #e7f3ff;
+  --panel: rgba(255,255,255,0.9);
+  --accent: #2b7cff;
+  --tile-size: 36px;
+}
+html,body{
+  height:100%;
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+#ui{
+  width: 960px;
+  max-width: calc(100vw - 20px);
+  margin: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(250,250,255,0.95));
+  border-radius:12px;
+  box-shadow: 0 8px 30px rgba(20,40,80,0.12);
+  padding: 12px;
+}
+#topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:8px;
+}
+#controls{
+  color:#333;
+  font-size:14px;
+}
+#save-load button{
+  margin-left:6px;
+  padding:6px 10px;
+  border-radius:8px;
+  border:1px solid rgba(0,0,0,0.06);
+  background:var(--panel);
+  cursor:pointer;
+}
+canvas{
+  display:block;
+  width:100%;
+  height:auto;
+  background: linear-gradient(#bfe6ff, #eaffff);
+  border-radius:8px;
+  box-shadow: inset 0 -20px 60px rgba(0,0,0,0.03);
+}
+#inventory{
+  margin-top:8px;
+  display:flex;
+  gap:8px;
+}
+.slot{
+  padding:8px 12px;
+  border-radius:8px;
+  background:rgba(255,255,255,0.9);
+  border:1px solid rgba(0,0,0,0.06);
+  cursor:pointer;
+  user-select:none;
+  font-weight:600;
+  font-size:14px;
+}
+.slot.selected{
+  outline:3px solid var(--accent);
+  transform: translateY(-2px);
+}
